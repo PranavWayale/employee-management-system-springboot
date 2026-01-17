@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Employee Management</title>
+    <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<div class="container">
+
+<h2>Employee Management System</h2>
+
+<form id="employeeForm">
+    <input type="text" id="name" placeholder="Name" required>
+    <input type="email" id="email" placeholder="Email" required>
+    <input type="text" id="department" placeholder="Department">
+    <input type="number" id="salary" placeholder="Salary">
+    <button type="submit" id="submitBtn">Add Employee</button>
+
+    <input type="hidden" id="employeeId">
+
+</form>
+
+<h3>Employees</h3>
+
+<table>
+    <thead>
+        <tr>
+            <th>ID</th><th>Name</th><th>Email</th>
+            <th>Department</th><th>Salary</th><th>Action</th>
+        </tr>
+    </thead>
+    <tbody id="employeeTable"></tbody>
+</table>
+
+</div>
+<script src="/script.js"></script>
+</body>
+
+</html>
